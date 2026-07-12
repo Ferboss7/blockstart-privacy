@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Berth Keeper</string>
+    <string name="key_backspace">Backspace</string>
+    <string name="key_ok">OK</string>
+    <string name="clear">CLEAR</string>
+</resources>
